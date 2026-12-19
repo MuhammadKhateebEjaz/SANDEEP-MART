@@ -603,21 +603,39 @@ Thank you!`;
     }
 
     
-// ==================================
-// GIFT POPUP FUNCTIONALITY
-// ==================================
 
-const giftPopup = document.getElementById("giftPopup");
-const enterStore = document.getElementById("enterStore");
+/* ==================================
+   GIFT POPUP - FIXED FUNCTIONALITY
+================================== */
 
-document.body.classList.add("gift-open");
+document.addEventListener("DOMContentLoaded", function () {
 
-enterStore.addEventListener("click", function () {
+    const giftPopup = document.getElementById("giftPopup");
+    const enterStore = document.getElementById("enterStore");
 
-    giftPopup.classList.add("hide");
-    document.body.classList.remove("gift-open");
+    if (!giftPopup || !enterStore) {
+        console.error("Gift Popup elements not found!");
+        return;
+    }
+
+    document.body.classList.add("gift-open");
+
+    enterStore.addEventListener("click", function (event) {
+
+        event.preventDefault();
+
+        giftPopup.classList.add("hide");
+
+        document.body.classList.remove("gift-open");
+
+        setTimeout(function () {
+            giftPopup.style.display = "none";
+        }, 650);
+
+    });
 
 });
+
 
 
     
