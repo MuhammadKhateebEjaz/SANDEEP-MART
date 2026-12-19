@@ -813,6 +813,11 @@ button {
 ================================== */
 
 .gift-overlay {
+body.gift-open {
+    overflow: hidden;
+}
+
+   
     position: fixed;
     inset: 0;
     z-index: 99999;
@@ -837,6 +842,7 @@ button {
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
+    transform: scale(1.03);
 }
 
 .gift-popup {
@@ -983,6 +989,8 @@ button {
 }
 
 .gift-button {
+   min-height: 48px;
+line-height: 1.5;
     display: block;
     width: 100%;
 
