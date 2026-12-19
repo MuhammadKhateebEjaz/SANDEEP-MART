@@ -592,9 +592,12 @@ Thank you!`;
 const giftPopup = document.getElementById("giftPopup");
 const enterStore = document.getElementById("enterStore");
 
+document.body.classList.add("gift-open");
+
 enterStore.addEventListener("click", function () {
 
     giftPopup.classList.add("hide");
+    document.body.classList.remove("gift-open");
 
 });
 
