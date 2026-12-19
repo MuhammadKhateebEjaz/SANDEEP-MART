@@ -1,0 +1,541 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SANDEEP MART | Online Shopping Store</title>
+
+    <meta name="description" content="Shop ladies clothing, beauty products, jewellery, bags and accessories at SANDEEP MART.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <a href="#home" class="logo">
+        SANDEEP <span>MART.</span>
+    </a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#categories">Categories</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#products" class="header-btn">
+        Shop Now <i class="fas fa-arrow-right"></i>
+    </a>
+
+</header>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="tag">
+            WELCOME TO SANDEEP MART
+        </span>
+
+        <h1>
+            Everything You Love,
+            <span>All in One Place.</span>
+        </h1>
+
+        <p>
+            Discover beautiful fashion, ladies clothing,
+            beauty products, jewellery, accessories and more.
+            Shop your favourite products with ease.
+        </p>
+
+        <a href="#products" class="main-btn">
+            Explore Products <i class="fas fa-arrow-right"></i>
+        </a>
+
+        <div class="hero-features">
+            <span><i class="fas fa-check-circle"></i> Quality Products</span>
+            <span><i class="fas fa-check-circle"></i> Easy Ordering</span>
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000"
+            alt="SANDEEP MART Shopping"
+        >
+
+        <div class="image-label">
+            <strong>YOUR STYLE</strong>
+            <span>YOUR CHOICE</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CATEGORIES -->
+
+<section class="categories section" id="categories">
+
+    <div class="section-heading">
+
+        <span>EXPLORE COLLECTIONS</span>
+
+        <h2>Shop By Category</h2>
+
+        <p>Find everything you need in one place.</p>
+
+    </div>
+
+    <div class="category-grid">
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-shirt"></i>
+            <h3>Clothing</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-wand-magic-sparkles"></i>
+            <h3>Beauty</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-gem"></i>
+            <h3>Jewellery</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-bag-shopping"></i>
+            <h3>Bags</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-shoe-prints"></i>
+            <h3>Footwear</h3>
+        </a>
+
+        <a href="#products" class="category-card">
+            <i class="fas fa-glasses"></i>
+            <h3>Accessories</h3>
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTS -->
+
+<section class="products section" id="products">
+
+    <div class="section-heading">
+
+        <span>OUR COLLECTION</span>
+
+        <h2>Latest Products</h2>
+
+        <p>Explore our amazing shopping collection.</p>
+
+    </div>
+
+    <!-- SEARCH -->
+
+    <div class="search-box">
+
+        <i class="fas fa-search"></i>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search your favourite products..."
+            oninput="searchProducts()"
+        >
+
+    </div>
+
+
+    <!-- PRODUCT GRID -->
+
+    <div class="product-grid" id="productGrid">
+
+
+        <!-- PRODUCT 1 -->
+
+        <div class="product-card" data-name="Elegant Ladies Dress" data-category="clothing">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600"
+                alt="Ladies Dress">
+
+                <span class="product-badge">Popular</span>
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Clothing</span>
+
+                <h3>Elegant Ladies Dress</h3>
+
+                <p class="price">Rs. 2,500</p>
+
+                <button onclick="orderProduct('Elegant Ladies Dress', 2500)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 2 -->
+
+        <div class="product-card" data-name="Stylish Ladies Bag" data-category="bags">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600"
+                alt="Ladies Bag">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Bags</span>
+
+                <h3>Stylish Ladies Bag</h3>
+
+                <p class="price">Rs. 1,800</p>
+
+                <button onclick="orderProduct('Stylish Ladies Bag', 1800)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 3 -->
+
+        <div class="product-card" data-name="Beauty Essentials" data-category="beauty">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600"
+                alt="Beauty Products">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Beauty</span>
+
+                <h3>Beauty Essentials</h3>
+
+                <p class="price">Rs. 1,200</p>
+
+                <button onclick="orderProduct('Beauty Essentials', 1200)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 4 -->
+
+        <div class="product-card" data-name="Elegant Jewellery Set" data-category="jewellery">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=600"
+                alt="Jewellery">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Jewellery</span>
+
+                <h3>Elegant Jewellery Set</h3>
+
+                <p class="price">Rs. 950</p>
+
+                <button onclick="orderProduct('Elegant Jewellery Set', 950)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 5 -->
+
+        <div class="product-card" data-name="Fashion Shoes" data-category="footwear">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600"
+                alt="Fashion Shoes">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Footwear</span>
+
+                <h3>Fashion Shoes</h3>
+
+                <p class="price">Rs. 2,000</p>
+
+                <button onclick="orderProduct('Fashion Shoes', 2000)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- PRODUCT 6 -->
+
+        <div class="product-card" data-name="Stylish Watch" data-category="accessories">
+
+            <div class="product-image">
+
+                <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600"
+                alt="Watch">
+
+            </div>
+
+            <div class="product-info">
+
+                <span class="category-name">Accessories</span>
+
+                <h3>Stylish Watch</h3>
+
+                <p class="price">Rs. 1,500</p>
+
+                <button onclick="orderProduct('Stylish Watch', 1500)">
+                    <i class="fab fa-whatsapp"></i> Order Now
+                </button>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+    <p class="no-products" id="noProducts">
+        No products found.
+    </p>
+
+</section>
+
+
+<!-- WHY CHOOSE US -->
+
+<section class="features section">
+
+    <div class="section-heading">
+
+        <span>WHY SANDEEP MART</span>
+
+        <h2>Shopping Made Easy</h2>
+
+    </div>
+
+    <div class="feature-grid">
+
+        <div class="feature-card">
+            <i class="fas fa-bag-shopping"></i>
+            <h3>Quality Collection</h3>
+            <p>Explore a variety of products and collections.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-headset"></i>
+            <h3>Easy Communication</h3>
+            <p>Contact us directly through WhatsApp.</p>
+        </div>
+
+        <div class="feature-card">
+            <i class="fas fa-mobile-screen"></i>
+            <h3>Easy Ordering</h3>
+            <p>Choose your product and send your order easily.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="contact-content">
+
+        <span>WE ARE HERE TO HELP</span>
+
+        <h2>Ready to Place Your Order?</h2>
+
+        <p>
+            Select your favourite product and contact us
+            directly on WhatsApp.
+        </p>
+
+        <a href="https://wa.me/923172945014" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            Chat With Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <h2>SANDEEP <span>MART.</span></h2>
+
+    <p class="footer-tagline">
+        Fashion • Beauty • Lifestyle • More
+    </p>
+
+    <div class="footer-social">
+
+        <a href="https://wa.me/923172945014" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+    </div>
+
+    <div class="developer">
+
+        <span>Created & Developed By</span>
+
+        <strong>Muhammad Khateeb Ejaz</strong>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 SANDEEP MART. All Rights Reserved.
+    </div>
+
+</footer>
+
+
+<!-- WHATSAPP FLOAT BUTTON -->
+
+<a href="https://wa.me/923172945014"
+   class="whatsapp-float"
+   target="_blank"
+   aria-label="Contact on WhatsApp">
+
+    <i class="fab fa-whatsapp"></i>
+
+</a>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+    // WHATSAPP NUMBER
+
+    const whatsappNumber = "923172945014";
+
+
+    // PRODUCT ORDER FUNCTION
+
+    function orderProduct(name, price) {
+
+        const message = `Assalam-o-Alaikum!
+
+I want to order this product from SANDEEP MART.
+
+Product: ${name}
+Price: Rs. ${price.toLocaleString("en-PK")}
+
+Please share more details about availability and delivery.
+
+Thank you!`;
+
+        const whatsappURL =
+            `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+        window.open(whatsappURL, "_blank");
+
+    }
+
+
+    // PRODUCT SEARCH
+
+    function searchProducts() {
+
+        const searchValue =
+            document.getElementById("searchInput").value.toLowerCase();
+
+        const products =
+            document.querySelectorAll(".product-card");
+
+        let visibleCount = 0;
+
+        products.forEach(product => {
+
+            const name =
+                product.dataset.name.toLowerCase();
+
+            const category =
+                product.dataset.category.toLowerCase();
+
+            if (
+                name.includes(searchValue) ||
+                category.includes(searchValue)
+            ) {
+
+                product.style.display = "block";
+                visibleCount++;
+
+            } else {
+
+                product.style.display = "none";
+
+            }
+
+        });
+
+        document.getElementById("noProducts").style.display =
+            visibleCount === 0 ? "block" : "none";
+
+    }
+
+</script>
+
+</body>
+</html>
