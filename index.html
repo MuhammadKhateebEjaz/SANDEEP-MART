@@ -619,6 +619,74 @@ enterStore.addEventListener("click", function () {
 
 });
 
+
+    
+/* =====================================
+   MOBILE THREE DOTS MENU
+===================================== */
+
+const menuToggle = document.getElementById("menuToggle");
+const navbar = document.getElementById("navbar");
+
+// OPEN / CLOSE MENU
+menuToggle.addEventListener("click", function () {
+
+    const isOpen = navbar.classList.toggle("show-menu");
+
+    menuToggle.classList.toggle("active", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+// CLOSE MENU AFTER CLICKING A LINK
+navbar.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", function () {
+
+        navbar.classList.remove("show-menu");
+
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+// CLOSE MENU WHEN CLICKING OUTSIDE
+document.addEventListener("click", function (event) {
+
+    if (
+        !navbar.contains(event.target) &&
+        !menuToggle.contains(event.target)
+    ) {
+
+        navbar.classList.remove("show-menu");
+
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    }
+
+});
+
+// CLOSE MENU WHEN RESIZING TO DESKTOP
+window.addEventListener("resize", function () {
+
+    if (window.innerWidth > 600) {
+
+        navbar.classList.remove("show-menu");
+
+        menuToggle.classList.remove("active");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+    }
+
+});
+
 </script>
 
 </body>
